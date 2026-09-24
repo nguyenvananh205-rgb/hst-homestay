@@ -1,11 +1,13 @@
 # macOS
 .DS_Store
 
-# Cấu hình cá nhân (BMAD, Claude Code)
-*.user.toml
-.claude/settings.local.json
+# Công cụ BMAD Method và Claude Code: chỉ dùng ở máy local
+.claude/
+_bmad/
+# Symlink để BMAD ghi tài liệu vào docs/
+/_bmad-output
 
-# Bản sao trùng với _bmad-output/planning-artifacts/homestay-domain-analysis.md
+# Bản sao trùng với docs/planning-artifacts/homestay-domain-analysis.md
 /homestay-domain-analysis.md
 
 # Code (khi bắt đầu phát triển)
