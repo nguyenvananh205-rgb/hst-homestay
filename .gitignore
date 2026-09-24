@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Cấu hình cá nhân (BMAD, Claude Code)
+*.user.toml
+.claude/settings.local.json
+
+# Bản sao trùng với _bmad-output/planning-artifacts/homestay-domain-analysis.md
+/homestay-domain-analysis.md
+
+# Code (khi bắt đầu phát triển)
+node_modules/
+dist/
+.env
+.env.local
