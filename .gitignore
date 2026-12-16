@@ -23,6 +23,9 @@ _pipeline/
 _versions/
 Mo-dashboard.command
 
+# Data Model BA: chỉ giữ trên máy, không đưa lên repo public
+/docs-BA/Data Model/
+
 # Ảnh tham khảo, ảnh chụp màn hình, video quay màn hình (nặng, nguồn từ web)
 /ảnh hs/
 *.mov
