@@ -2,6 +2,7 @@
 .DS_Store
 
 # Công cụ BMAD Method và Claude Code: chỉ dùng ở máy local
+# (gồm .claude/settings.json, .claude/settings.local.json, .claude/worktrees/)
 .claude/
 _bmad/
 # Symlink để BMAD ghi tài liệu vào docs/
@@ -10,8 +11,25 @@ _bmad/
 # Bản sao trùng với docs/planning-artifacts/homestay-domain-analysis.md
 /homestay-domain-analysis.md
 
+# Tài liệu BA chỉ giữ trên máy: repo đang public, không đưa lên GitHub
+/docs-BA/
+
+# Pipeline tracker (ba-pipeline-tracker): dashboard, trạng thái, nhật ký chỉ dùng trên máy BA
+docs/*/_pipeline/
+docs/*/_versions/
+docs/*/Mo-dashboard.command
+docs/*/QUY-DINH-CHUNG.md
+docs/*/HUONG-DAN-QUY-TRINH.md
+
+# Ảnh tham khảo tải từ web và quay màn hình (bản quyền của nguồn, repo đang public)
+/ảnh hs/
+
+# Mật khẩu, khoá API: không bao giờ lên GitHub
+.env
+.env.*
+!.env.example
+
 # Code (khi bắt đầu phát triển)
 node_modules/
 dist/
-.env
-.env.local
+build/
