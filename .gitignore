@@ -11,12 +11,10 @@ _bmad/
 # Bản sao trùng với docs/planning-artifacts/homestay-domain-analysis.md
 /homestay-domain-analysis.md
 
+# Tài liệu BA chỉ giữ trên máy: repo đang public, không đưa lên GitHub
+/docs-BA/
+
 # Pipeline tracker (ba-pipeline-tracker): dashboard, trạng thái, nhật ký chỉ dùng trên máy BA
-docs-BA/*/_pipeline/
-docs-BA/*/_versions/
-docs-BA/*/Mo-dashboard.command
-docs-BA/*/QUY-DINH-CHUNG.md
-docs-BA/*/HUONG-DAN-QUY-TRINH.md
 docs/*/_pipeline/
 docs/*/_versions/
 docs/*/Mo-dashboard.command
