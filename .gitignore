@@ -15,3 +15,20 @@ node_modules/
 dist/
 .env
 .env.local
+
+# Pipeline tracker BA: dashboard, trạng thái, nhật ký chỉ dùng trên máy
+docs-BA/*/QUY-DINH-CHUNG.md
+docs-BA/*/HUONG-DAN-QUY-TRINH.md
+_pipeline/
+_versions/
+Mo-dashboard.command
+
+# Ảnh tham khảo, ảnh chụp màn hình, video quay màn hình (nặng, nguồn từ web)
+/ảnh hs/
+*.mov
+
+# Khoá, mật khẩu
+.env.*
+!.env.example
+*.pem
+*.key
